@@ -34,3 +34,14 @@ py -m playwright install chromium
 # 3. Ejecutar el bot RPA
 py main.py
 ~~~
+
+---
+
+## 👨‍💻 Autor
+
+**Carlos Fernando Vanegas Alfonso**  
+*Ingeniero de Datos & Especialista en Automatización e Inteligencia Artificial*  
+[LinkedIn](https://www.linkedin.com/in/carlos-vanegas-0a2897218/) | [GitHub](https://github.com/CarlosVanegas427)
+
+
+

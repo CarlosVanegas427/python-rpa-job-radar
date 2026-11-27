@@ -1,0 +1,15 @@
+# 🤖 Python RPA Job Radar — Automatización Web & Scoring de Vacantes
+
+Bot de **Automatización Robótica de Procesos (RPA)** desarrollado en **Python** con **Playwright** que navega de forma autónoma en portales abiertos de empleo tecnológico, extrae ofertas relevantes, calcula un puntaje de afinidad contra un stack técnico objetivo y genera reportes ejecutivos en **Excel (`.xlsx`)** con control histórico de duplicados.
+
+---
+
+## 🏗️ Flujo de Automatización
+
+```mermaid
+flowchart LR
+    A[Playwright Browser Engine] -->|Extracción DOM + Manejo Timeouts| B[Parser Estructurado]
+    B -->|Pandas: Deduplicación & Scoring| C[Ranking de Afinidad %]
+    C -->|Control Histórico CSV| D{¿Vacante Nueva?}
+    D -->|Sí| E[Exportación Multi-Hoja Excel .xlsx]
+    D -->|No| F[Omitir Duplicado]

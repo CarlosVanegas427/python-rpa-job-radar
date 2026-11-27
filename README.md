@@ -6,19 +6,20 @@ Bot de **Automatización Robótica de Procesos (RPA)** desarrollado en **Python*
 
 ## 🏗️ Flujo de Automatización
 
-```mermaid
+~~~mermaid
 flowchart LR
     A[Playwright Browser Engine] -->|Extracción DOM + Manejo Timeouts| B[Parser Estructurado]
     B -->|Pandas: Deduplicación & Scoring| C[Ranking de Afinidad %]
     C -->|Control Histórico CSV| D{¿Vacante Nueva?}
     D -->|Sí| E[Exportación Multi-Hoja Excel .xlsx]
     D -->|No| F[Omitir Duplicado]
+~~~
 
 ## 🛠️ Instalación y Ejecución
 
-```bash
+~~~bash
 # 1. Clonar el repositorio (o descargar el ZIP desde GitHub)
-git clone https://github.com/CarlosVanegas427/python-rpa-job-radar.git
+git clone [https://github.com/CarlosVanegas427/python-rpa-job-radar.git](https://github.com/CarlosVanegas427/python-rpa-job-radar.git)
 cd python-rpa-job-radar
 
 # 2. Instalar dependencias y binarios de Chromium
@@ -32,3 +33,4 @@ py -m playwright install chromium
 
 # 3. Ejecutar el bot RPA
 py main.py
+~~~
